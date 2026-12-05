@@ -1,0 +1,8 @@
+{
+  "name": "Hisab Kitab",
+  "description": "Fast, clutter-free expense, income, and udhaar ledger app for everyday users and shopkeepers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
